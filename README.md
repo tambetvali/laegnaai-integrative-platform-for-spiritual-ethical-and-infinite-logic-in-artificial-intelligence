@@ -1,3 +1,17 @@
+This is a blink page which is not hosted any more as I lack blink credits.
+
+https://spireason.neocities.org/Additional/webpages contains commented out block of it's original position:
+
+     <!--
+     <div class="section" style="border-left: 4px solid #005577; background: #e6f7ff;">
+       <h2><span class="emoji">⚛️</span> 
+         <a href="https://laegnaai-integrative-platform-jwmcih9l.sites.blink.new/" target="_blank">LaegnaAI Integrative Platform ∞</a>
+       </h2>
+       <p>An integrative portal where artificial intelligence meets somatic wisdom and cosmic design. 
+          A bridge between logic, embodiment, and universal flow — weaving technology with transcendence.</p>
+     </div>
+     -->
+
 # Enhanced Vite React TypeScript Template
 
 This template includes built-in detection for missing CSS variables between your Tailwind config and CSS files.
